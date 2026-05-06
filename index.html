@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nancy Taswala – AI Engineer</title>
-<meta name="description" content="Nancy Taswala – AI Engineer specializing in Knowledge Graphs & GraphRAG. Building AI systems grounded in structured knowledge — so they reason, not guess.">
+<title>Nancy Taswala | AI &amp; Data Engineer</title>
+<meta name="description" content="Nancy Taswala - AI and Data Engineer specializing in Knowledge Graphs, GraphRAG, and analytics. Graduate student at Northeastern University.">
 
 <!-- Favicon -->
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -13,8 +13,8 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nancy.dev">
-<meta property="og:title" content="Nancy Taswala – AI Engineer">
-<meta property="og:description" content="Building AI systems grounded in structured knowledge — so they reason, not guess. Knowledge Graphs, GraphRAG, and NLP.">
+<meta property="og:title" content="Nancy Taswala | AI &amp; Data Engineer">
+<meta property="og:description" content="AI and Data Engineer specializing in Knowledge Graphs, GraphRAG, and analytics pipelines. Northeastern University.">
 <meta property="og:image" content="https://nancy.dev/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,8 +22,8 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Nancy Taswala – AI Engineer">
-<meta name="twitter:description" content="Building AI systems grounded in structured knowledge — so they reason, not guess.">
+<meta name="twitter:title" content="Nancy Taswala | AI &amp; Data Engineer">
+<meta name="twitter:description" content="AI and Data Engineer specializing in Knowledge Graphs, GraphRAG, and analytics pipelines. Northeastern University.">
 <meta name="twitter:image" content="https://nancy.dev/og-image.png">
 
 <!-- SEO -->
@@ -173,32 +173,8 @@ a.stat:hover::after { opacity: 1; }
   color: var(--text-3); margin-bottom: 28px;
 }
 
-/* ── Experience (collapsible) ─────────────────── */
-.exp-toggle {
-  width: 100%; background: none; border: 1px solid var(--border);
-  border-radius: 12px; padding: 20px 24px;
-  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 1rem; font-weight: 500;
-  color: var(--text); cursor: pointer;
-  display: flex; justify-content: space-between;
-  align-items: center; transition: background .15s;
-  letter-spacing: -0.01em;
-}
-.exp-toggle:hover { background: var(--surface); }
-.exp-toggle .chevron {
-  transition: transform .25s ease;
-  color: var(--text-3); font-size: 1.25rem;
-}
-.exp-toggle[aria-expanded="true"] .chevron { transform: rotate(180deg); }
-
-.exp-panel {
-  max-height: 0; overflow: hidden;
-  transition: max-height .4s ease, opacity .3s ease;
-  opacity: 0;
-}
-.exp-panel.open { opacity: 1; }
-
-.work-card { margin-top: 32px; margin-bottom: 32px; }
+/* ── Experience ───────────────────────────────── */
+.work-card { margin-top: 0; margin-bottom: 32px; }
 .work-card:last-child { margin-bottom: 0; }
 .work-head {
   display: flex; justify-content: space-between;
@@ -267,17 +243,23 @@ a.stat:hover::after { opacity: 1; }
 .pub-meta { font-size: 0.8125rem; color: var(--text-3); white-space: nowrap; }
 
 /* ── Tech Stack ──────────────────────────────── */
-.tech-grid {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
+.tech-group { margin-bottom: 24px; }
+.tech-group:last-child { margin-bottom: 0; }
+.tech-group-label {
+  font-size: 0.75rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--text-3); margin-bottom: 10px;
 }
-.tech-item {
-  text-align: center; padding: 16px 8px;
-  border: 1px solid var(--border); border-radius: 10px;
-  transition: background .15s;
+.tech-pills {
+  display: flex; flex-wrap: wrap; gap: 8px;
 }
-.tech-item:hover { background: var(--surface); }
-.tech-icon { font-size: 1.25rem; margin-bottom: 6px; }
-.tech-name { font-size: 0.75rem; color: var(--text-2); }
+.tech-pill {
+  font-size: 0.8125rem; color: var(--text-2);
+  background: var(--surface); padding: 6px 14px;
+  border-radius: 980px; border: 1px solid var(--border);
+  transition: background .15s, color .15s;
+}
+.tech-pill:hover { background: var(--border); color: var(--text); }
 
 /* ── Connect ─────────────────────────────────── */
 .connect-text {
@@ -344,7 +326,7 @@ footer { padding: 48px 0 64px; }
   .hero h1, .hero-title { font-size: 1.875rem; }
   .stats { grid-template-columns: 1fr; }
   .stat-val { font-size: 1.375rem; }
-  .tech-grid { grid-template-columns: repeat(3, 1fr); }
+  .tech-pills { gap: 6px; }
   .project-grid { grid-template-columns: 1fr; }
   .work-head { flex-direction: column; gap: 2px; }
   .footer-inner { flex-direction: column; align-items: flex-start; }
@@ -360,7 +342,7 @@ footer { padding: 48px 0 64px; }
     <span class="topnav-left">Nancy Taswala</span>
     <div class="topnav-right">
       <a href="#">Resume</a>
-      <a class="nav-cta" href="mailto:nancy@placeholder.com">Get in Touch</a>
+      <a class="nav-cta" href="mailto:taswala.n@northeastern.edu">Get in Touch</a>
     </div>
   </div>
 </nav>
@@ -370,66 +352,58 @@ footer { padding: 48px 0 64px; }
   <!-- Hero -->
   <section class="hero">
     <h1>Nancy Taswala</h1>
-    <p class="hero-title">AI Engineer &mdash; Knowledge Graphs &amp; GraphRAG</p>
-    <p class="hero-desc">Building AI systems grounded in structured knowledge &mdash; so they reason, not guess.</p>
+    <p class="hero-title">AI &amp; Data Engineer</p>
+    <p class="hero-desc">Turning complex data into intelligent systems. Knowledge Graphs, GraphRAG, and analytics pipelines that ground AI in structured knowledge.</p>
     <p class="hero-meta">Boston, MA &#x1F1FA;&#x1F1F8;</p>
     <p class="hero-current">Currently: Graduate Student at Northeastern University</p>
     <div class="hero-links">
-      <a href="#"><svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
+      <a href="https://github.com/nancytaswala23"><svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
       <a href="#"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
-      <a href="mailto:nancy@placeholder.com"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>Email</a>
+      <a href="mailto:taswala.n@northeastern.edu"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>Email</a>
     </div>
   </section>
 
   <!-- Stats -->
   <div class="stats">
-    <a class="stat" href="#">
+    <div class="stat">
       <div class="stat-val">40% fewer</div>
       <div class="stat-label">hallucinations via graph-grounded LLM responses</div>
-    </a>
-    <a class="stat" href="#">
+    </div>
+    <div class="stat">
       <div class="stat-val">50K+</div>
       <div class="stat-label">relationships modeled in production Neo4j graphs</div>
-    </a>
-    <a class="stat" href="#">
+    </div>
+    <div class="stat">
       <div class="stat-val">3 pipelines</div>
       <div class="stat-label">GraphRAG built end-to-end at CareerGPT</div>
-    </a>
-    <a class="stat" href="#">
+    </div>
+    <div class="stat">
       <div class="stat-val">80% faster</div>
       <div class="stat-label">diagnosis with AI-powered ops agent</div>
-    </a>
+    </div>
   </div>
 
   <!-- Experience (collapsible) -->
   <section class="section" id="experience">
     <h2 class="section-label">Experience</h2>
-    <button class="exp-toggle" aria-expanded="false" onclick="var p=this.nextElementSibling,o=p.classList.toggle('open');this.setAttribute('aria-expanded',o);p.style.maxHeight=o?p.scrollHeight+'px':'0'">
-      <span>AI Engineer &mdash; Knowledge Graphs &amp; GraphRAG</span>
-      <span class="chevron">&#8595;</span>
-    </button>
-    <div class="exp-panel">
-
-      <div class="work-card">
-        <div class="work-head">
-          <span class="work-role">AI Engineer &mdash; Knowledge Graphs &amp; GraphRAG</span>
-          <span class="work-when">Jan 2026 &ndash; Present</span>
-        </div>
-        <div class="work-at">CareerGPT &middot; Co-op (Remote)</div>
-        <div class="work-body">
-          <p>Working on AI-driven recruiter intelligence products. Specializing in knowledge graph&ndash;based reasoning and GraphRAG pipelines to connect skills, roles, and candidate signals.</p>
-        </div>
-        <div class="work-tags">
-          <span>Neo4j</span>
-          <span>GraphRAG</span>
-          <span>Python</span>
-          <span>LangChain</span>
-          <span>NLP</span>
-          <span>RAG</span>
-          <span>Data Modeling</span>
-        </div>
+    <div class="work-card">
+      <div class="work-head">
+        <span class="work-role">AI Engineer, Knowledge Graphs &amp; GraphRAG</span>
+        <span class="work-when">Jan 2026 &ndash; Present</span>
       </div>
-
+      <div class="work-at">CareerGPT &middot; Co-op (Remote)</div>
+      <div class="work-body">
+        <p>Working on AI-driven recruiter intelligence products. Specializing in knowledge graph-based reasoning and GraphRAG pipelines to connect skills, roles, and candidate signals.</p>
+      </div>
+      <div class="work-tags">
+        <span>Neo4j</span>
+        <span>GraphRAG</span>
+        <span>Python</span>
+        <span>LangChain</span>
+        <span>NLP</span>
+        <span>RAG</span>
+        <span>Data Modeling</span>
+      </div>
     </div>
   </section>
 
@@ -441,7 +415,7 @@ footer { padding: 48px 0 64px; }
       <a class="project-card" href="https://github.com/nancytaswala23/Crime-Investigation-Graph-Using-Neo4j">
         <div class="pc-icon">&#x1F9E0;</div>
         <div class="pc-category">AI &middot; Knowledge Graph &middot; RAG</div>
-        <div class="pc-title">CrimeGraphRAG &mdash; AI Crime Investigation</div>
+        <div class="pc-title">CrimeGraphRAG</div>
         <div class="pc-desc">AI-powered crime investigation using Graph RAG for hallucination-free analysis through knowledge graphs and natural language queries over 30K+ records.</div>
         <div class="pc-tags">
           <span>Python</span>
@@ -454,9 +428,9 @@ footer { padding: 48px 0 64px; }
 
       <a class="project-card" href="https://github.com/nancytaswala23/BookShelf---A-Book-Recommendation-System">
         <div class="pc-icon">&#x1F4DA;</div>
-        <div class="pc-category">ML &middot; Published Research</div>
-        <div class="pc-title">BookShelf &mdash; Book Recommendation System</div>
-        <div class="pc-desc">Scalable recommendation system using collaborative filtering and matrix factorization for personalized discovery at scale. Published in IJSREM.</div>
+        <div class="pc-category">ML &middot; Recommendation Systems</div>
+        <div class="pc-title">BookShelf</div>
+        <div class="pc-desc">Scalable recommendation system using collaborative filtering and matrix factorization for personalized discovery at scale.</div>
         <div class="pc-tags">
           <span>Python</span>
           <span>Scikit-learn</span>
@@ -468,7 +442,7 @@ footer { padding: 48px 0 64px; }
       <a class="project-card" href="https://github.com/nancytaswala23/Hospital-Management-System">
         <div class="pc-icon">&#x1F3E5;</div>
         <div class="pc-category">Healthcare Analytics</div>
-        <div class="pc-title">MediHive &mdash; Healthcare Analytics Platform</div>
+        <div class="pc-title">MediHive</div>
         <div class="pc-desc">HIPAA-compliant data governance framework with star schema models. Reduced query latency by 60% and improved patient satisfaction insights by 25%.</div>
         <div class="pc-tags">
           <span>Python</span>
@@ -493,79 +467,58 @@ footer { padding: 48px 0 64px; }
   <!-- Tech Stack -->
   <section class="section">
     <h2 class="section-label">Tech Stack</h2>
-    <div class="tech-grid">
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F40D;</div>
-        <div class="tech-name">Python</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x2615;</div>
-        <div class="tech-name">Java</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F4CA;</div>
-        <div class="tech-name">SQL</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x26A1;</div>
-        <div class="tech-name">FastAPI</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F433;</div>
-        <div class="tech-name">Docker</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x2601;&#xFE0F;</div>
-        <div class="tech-name">AWS</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F504;</div>
-        <div class="tech-name">CI/CD</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F4C0;</div>
-        <div class="tech-name">Neo4j</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F916;</div>
-        <div class="tech-name">LLMs</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F578;&#xFE0F;</div>
-        <div class="tech-name">GraphRAG</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F9E0;</div>
-        <div class="tech-name">Machine Learning</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F5FA;&#xFE0F;</div>
-        <div class="tech-name">Knowledge Graphs</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F310;</div>
-        <div class="tech-name">Distributed Systems</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F4C8;</div>
-        <div class="tech-name">Power BI</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F4CB;</div>
-        <div class="tech-name">Tableau</div>
-      </div>
-      <div class="tech-item">
-        <div class="tech-icon">&#x1F418;</div>
-        <div class="tech-name">PostgreSQL</div>
+
+    <div class="tech-group">
+      <div class="tech-group-label">AI &amp; ML</div>
+      <div class="tech-pills">
+        <span class="tech-pill">LLMs</span>
+        <span class="tech-pill">GraphRAG</span>
+        <span class="tech-pill">Knowledge Graphs</span>
+        <span class="tech-pill">Machine Learning</span>
+        <span class="tech-pill">NLP</span>
+        <span class="tech-pill">LangChain</span>
       </div>
     </div>
+
+    <div class="tech-group">
+      <div class="tech-group-label">Languages &amp; Frameworks</div>
+      <div class="tech-pills">
+        <span class="tech-pill">Python</span>
+        <span class="tech-pill">Java</span>
+        <span class="tech-pill">SQL</span>
+        <span class="tech-pill">FastAPI</span>
+        <span class="tech-pill">Flask</span>
+      </div>
+    </div>
+
+    <div class="tech-group">
+      <div class="tech-group-label">Data &amp; Databases</div>
+      <div class="tech-pills">
+        <span class="tech-pill">Neo4j</span>
+        <span class="tech-pill">PostgreSQL</span>
+        <span class="tech-pill">DynamoDB</span>
+        <span class="tech-pill">Power BI</span>
+        <span class="tech-pill">Tableau</span>
+      </div>
+    </div>
+
+    <div class="tech-group">
+      <div class="tech-group-label">Infrastructure</div>
+      <div class="tech-pills">
+        <span class="tech-pill">AWS</span>
+        <span class="tech-pill">Docker</span>
+        <span class="tech-pill">CI/CD</span>
+        <span class="tech-pill">Distributed Systems</span>
+      </div>
+    </div>
+
   </section>
 
   <!-- Let's Connect -->
   <section class="section">
     <h2 class="section-label">Let's Connect</h2>
-    <p class="connect-text">Open to conversations around technology, data, and AI. Graduating in December 2026 and actively exploring full-time opportunities, as well as Spring 2027 co-op roles. Open to relocation.</p>
-    <a class="btn-primary" href="mailto:nancy@placeholder.com">Send me an email</a>
+    <p class="connect-text">Open to conversations around AI, data engineering, and analytics. Graduating in December 2026 and actively exploring full-time AI Engineer, Data Engineer, and Data Analyst opportunities, as well as Spring 2027 co-op roles. Open to relocation.</p>
+    <a class="btn-primary" href="mailto:taswala.n@northeastern.edu">Send me an email</a>
   </section>
 
 </main>
@@ -575,9 +528,9 @@ footer { padding: 48px 0 64px; }
     <div class="footer-inner">
       <span class="footer-copy">&copy; 2026 Nancy Taswala</span>
       <nav class="footer-nav">
-        <a href="#"><svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
+        <a href="https://github.com/nancytaswala23"><svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
         <a href="#"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
-        <a href="mailto:nancy@placeholder.com"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>Email</a>
+        <a href="mailto:taswala.n@northeastern.edu"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>Email</a>
       </nav>
     </div>
   </div>
