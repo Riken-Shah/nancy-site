@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <rect x="0" y="0" width="1200" height="630" fill="#fafafa"/>
+  <!-- Subtle border -->
+  <rect x="0" y="0" width="1200" height="1" fill="#e8e8ed"/>
+  <rect x="0" y="629" width="1200" height="1" fill="#e8e8ed"/>
+  <!-- Name -->
+  <text x="100" y="240" font-family="SF Pro Display, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="64" font-weight="600" fill="#1d1d1f" letter-spacing="-1.5">Nancy Taswala</text>
+  <!-- Title -->
+  <text x="100" y="310" font-family="SF Pro Display, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="36" font-weight="400" fill="#6e6e73" letter-spacing="-0.5">AI &amp; Data Engineer</text>
+  <!-- Subtitle -->
+  <text x="100" y="370" font-family="SF Pro Text, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="400" fill="#86868b">Knowledge Graphs · GraphRAG · Analytics</text>
+  <!-- Location -->
+  <text x="100" y="420" font-family="SF Pro Text, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="400" fill="#aeaeb2">Northeastern University · Boston, MA</text>
+  <!-- Accent line -->
+  <rect x="100" y="180" width="60" height="4" rx="2" fill="#1d1d1f"/>
+</svg>
